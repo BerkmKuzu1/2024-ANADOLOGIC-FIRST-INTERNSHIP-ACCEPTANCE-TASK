@@ -1,4 +1,4 @@
-# AnadoLogic 2024 Staj Görevi
+# AnadoLogic 2024 Staj Kabul Görevi
 
 - Görev: [docs/task.md](docs/task.md) ([orijinal PDF](docs/berk_muammer_kuzu_task.pdf))
 - Dil: VHDL-2008
